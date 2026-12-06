@@ -1,0 +1,47 @@
+[
+  {
+    "doc_id": "DOC-001",
+    "title": "Solid-State Sulfide Electrolyte Architecture for High-Density Lithium Battery",
+    "abstract": "We propose a dual-layer solid-state electrolyte system that improves lithium battery cycle life by 42%.",
+    "year": 2025,
+    "source_type": "paper",
+    "identifier": "10.1000/ssb.2025.001",
+    "authors": ["A. Pratama", "B. Santoso"]
+  },
+  {
+    "doc_id": "DOC-001-DUP",
+    "title": "Solid-State Sulfide Electrolyte Architecture for High-Density Lithium Battery",
+    "abstract": "Duplicate indexed record.",
+    "year": 2025,
+    "source_type": "paper",
+    "identifier": "10.1000/ssb.2025.001",
+    "authors": ["A. Pratama"]
+  },
+  {
+    "doc_id": "PAT-002",
+    "title": "Method for Manufacturing Ceramic Separator in Battery Cell",
+    "abstract": "A patent method for coating ceramic separator membranes in battery manufacturing.",
+    "year": 2024,
+    "source_type": "patent",
+    "identifier": "US20240112233A1",
+    "authors": ["N. Wijaya"]
+  },
+  {
+    "doc_id": "DOC-003",
+    "title": "A Survey of Solid-State Battery Market Trends",
+    "abstract": "This survey summarizes global solid-state battery commercialization announcements.",
+    "year": 2025,
+    "source_type": "paper",
+    "identifier": "10.1000/ssb.2025.003",
+    "authors": ["C. Kusuma"]
+  },
+  {
+    "doc_id": "DOC-004",
+    "title": "Legacy Lead-Acid Battery Maintenance",
+    "abstract": "Maintenance checklist for industrial lead-acid units.",
+    "year": 2015,
+    "source_type": "paper",
+    "identifier": "10.1000/legacy.2015.004",
+    "authors": ["D. Hartono"]
+  }
+]
