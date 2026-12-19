@@ -1,5 +1,7 @@
 # Multi-Agent Literature & Patent Review Pipeline
 
+[![CI](https://github.com/nazaa-arch/multi-agent-slr-patent-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/multi-agent-slr-patent-pipeline/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Pipeline Python **zero-dependency** yang terinspirasi oleh **AgentSLR** untuk melakukan *Systematic Literature Review (SLR)* dan penapisan paten secara otomatis menggunakan arsitektur multi-agen, pelacakan alur **PRISMA**, resolusi konflik, dan antrean verifikasi **Human-in-the-Loop (HITL)**.
 
 ## Fitur Utama / Key Features
